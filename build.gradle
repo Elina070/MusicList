@@ -1,0 +1,13 @@
+plugins { id 'java' }
+apply plugin: 'application'
+application { mainClass = 'edu.java.app.Main' }
+
+group = 'edu.java'
+version = '1.0.0'
+
+java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
+
+repositories { mavenCentral() }
+dependencies { implementation 'org.xerial:sqlite-jdbc:3.50.3.0' }
+
+jar { manifest { attributes 'Main-Class': 'edu.java.app.Main' } }

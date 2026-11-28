@@ -1,1 +1,8 @@
-/bin/
+.gradle/
+build/
+bin/
+*.db
+*.db-shm
+*.db-wal
+.idea/
+*.iml
