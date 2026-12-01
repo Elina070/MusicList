@@ -11,7 +11,7 @@ public class ToolbarFactory {
         if(!detail)add(bar,"Импорт","import",action);
         add(bar,"Добавить","add",action);add(bar,"Удалить","delete",action);
         add(bar,"Найти","find",action);add(bar,"Сортировка","sort",action);
-        add(bar,"Top-N","top",action);add(bar,"Отменить","undo",action);add(bar,"Повторить","redo",action);
+        add(bar,"Top-N","top",action);
         return bar;
     }
     private void add(JToolBar bar,String label,String command,Consumer<String> action){JButton b=new JButton(label);b.setActionCommand(command);b.addActionListener(e->action.accept(command));bar.add(b);}
